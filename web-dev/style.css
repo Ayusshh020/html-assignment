@@ -1,0 +1,138 @@
+/* 1. Global Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* 2. Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 10%;
+    background: #5d46a0; /* Projector wala purple */
+    color: white;
+}
+
+.logo { font-size: 1.4rem; font-weight: bold; }
+.logo span { color: #b39ddb; }
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+}
+
+.nav-links a { color: #eee; text-decoration: none; font-size: 0.9rem; }
+.nav-btn {
+    background: #7e57c2;
+    padding: 8px 20px;
+    border-radius: 5px;
+    color: white !important;
+}
+
+/* 3. Purple Hero Section */
+.hero {
+    background: #673ab7;
+    color: white;
+    padding: 80px 10%;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero-text { flex: 1.2; }
+.hero-text h1 { font-family: 'Fredoka', sans-serif; font-size: 3rem; margin-bottom: 20px; }
+.hero-text p { font-size: 1.1rem; margin-bottom: 30px; opacity: 0.9; }
+
+.hero-btn {
+    background: #9575cd;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Mockup UI Graphic */
+.mockup-ui {
+    flex: 1;
+    background: #eee;
+    height: 300px;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+.dot-row span { display: inline-block; width: 8px; height: 8px; background: #ccc; border-radius: 50%; margin-right: 5px; }
+.ui-line { height: 10px; background: #ddd; margin: 15px 0; border-radius: 5px; }
+.ui-line.long { width: 80%; }
+.ui-line.short { width: 40%; }
+.ui-img-box { height: 150px; background: #fff; margin-top: 20px; border-radius: 5px; }
+
+/* 4. Services Grid */
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 50px 10%;
+    margin-top: -40px; /* Overlap effect */
+}
+
+.service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.service-card .icon { font-size: 2.5rem; margin-bottom: 15px; }
+
+/* 5. About Us */
+.about { padding: 80px 10%; }
+.about-container {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.about-text { flex: 1; }
+.about-text h2 { margin-bottom: 20px; font-family: 'Fredoka', sans-serif; }
+.about-image { flex: 1; }
+.about-image img { width: 100%; border-radius: 10px; }
+
+/* 6. Projects Section */
+.projects { padding: 80px 10%; text-align: center; background: #fff; }
+.section-title { margin-bottom: 40px; font-family: 'Fredoka', sans-serif; }
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.project-card img { width: 100%; border-radius: 8px; height: 200px; object-fit: cover; }
+.project-card h4 { margin-top: 15px; color: #666; }
+
+footer { padding: 40px; text-align: center; color: #999; font-size: 0.8rem; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-container, .about-container, .services, .project-grid {
+        flex-direction: column;
+        grid-template-columns: 1fr;
+    }
+}

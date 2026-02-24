@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fusion | Shadow's Dynamic Site</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="blob blob-purple"></div>
+    <div class="blob blob-green"></div>
+    <div class="blob blob-cyan"></div>
+
+    <div class="glass-container" id="mainContainer">
+        <nav class="navbar">
+            <div class="logo">Fusion<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><button class="nav-btn" onclick="personalizeSite()">Get in Touch</button></li>
+            </ul>
+        </nav>
+
+        <main class="hero">
+            <div class="hero-content">
+                <span class="tagline">main container</span>
+                <h1 id="heroTitle">Unlock Your <br>Digital <br><span class="gradient-text">Potential.</span></h1>
+                <p>We craft stunning, high-performance and digital experiences that drive growth and innovation.</p>
+                <div class="cta-group">
+                    <button class="btn-primary">Start Your Project</button>
+                    <button class="btn-secondary">Learn More</button>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="floating-element element-1"></div>
+                <div class="floating-element element-2"></div>
+                <div class="floating-element element-3"></div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Personalization logic for Dynamic Site assignment
+        function personalizeSite() {
+            let name = prompt("Enter your name, Shadow:");
+            if(name) {
+                document.getElementById('heroTitle').innerHTML = `Unlock Your <br>Digital <br><span class='gradient-text'>Potential, ${name}.</span>`;
+            }
+        }
+
+        // 3D Tilt Effect
+        const container = document.getElementById('mainContainer');
+        document.addEventListener('mousemove', (e) => {
+            let x = (window.innerWidth / 2 - e.pageX) / 45;
+            let y = (window.innerHeight / 2 - e.pageY) / 45;
+            container.style.transform = `rotateY(${x}deg) rotateX(${y}deg)`;
+        });
+    </script>
+</body>
+</html>

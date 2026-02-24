@@ -1,0 +1,221 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header & Navbar */
+.header {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1600');
+    background-size: cover;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 50px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    position: relative;
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+/* Hover Underline Effect */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #d34817;
+    bottom: 0;
+    left: 0;
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-links a:hover {
+    color: #d34817;
+}
+
+/* Hero Content */
+.hero-text {
+    padding: 100px 50px;
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 55px;
+}
+
+.hero-text span {
+    font-weight: normal;
+}
+
+.btn-orange {
+    background: #d34817;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* About Section */
+.about-section {
+    display: flex;
+    padding: 80px 50px;
+    align-items: center;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    color: #d34817;
+    margin-bottom: 20px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.btn-black {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Gallery Section */
+.gallery-section {
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.grid-container img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* Service Boxes */
+.services-row {
+    display: flex;
+    height: 300px;
+}
+
+.box {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.orange-box { background: #d34817; }
+.dark-box { background: #222; }
+
+/* Contact Section (Centered) */
+.contact-section {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.form-bg {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800');
+    background-size: cover;
+    padding: 60px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.my-form {
+    width: 500px;
+}
+
+.my-form input, .my-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+.btn-orange-send {
+    background: #d34817;
+    color: white;
+    padding: 12px 60px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Pop Effect for All Buttons & Images */
+.btn-orange:hover, .btn-black:hover, .btn-orange-send:hover, .grid-container img:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Footer Area */
+.footer {
+    background: #111;
+    color: #ccc;
+    display: flex;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+.footer-box h3 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.bottom-bar {
+    background: white;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+}
